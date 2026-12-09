@@ -1,146 +1,182 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6366F1&height=200&section=header&text=Vijay%20Konakeri&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Agentic%20Systems&descSize=18&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vijay%20Konakeri&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=ffffff"/>
 
-<p>
-  <a href="https://vijaykonakeri.dev"><img src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/vijay-konakeri"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://medium.com/@vijay.bk698"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white"/></a>
-  <a href="https://twitter.com/vijaykonakeri"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white"/></a>
-  <a href="mailto:vijay.bk698@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+### AI Engineer | Building Intelligent Systems with LLMs & Gen AI
+
+<p align="center">
+  <a href="https://vijaykonakeri.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-4285F4?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/vijay-konakeri"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Vijay-konakeri"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://medium.com/@vijay.bk698"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="mailto:vijay.bk698@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-**I design and ship LLM-powered systems that hold up in production.**
-<br/>
-Retrieval, agents, fine-tuning, and the APIs and infrastructure around them.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Gen+AI+%7C+LLMs+%7C+RAG+Systems;Building+Production+AI+Solutions;2%2B+Years+in+AI%2FML+Engineering;Open+Source+Contributor" alt="Typing SVG"/>
 
 </div>
 
-<br/>
+<br>
 
-## 🔭 What I Work On
+## 💫 About Me
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img align="right" alt="AI Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
-### 🔍 Retrieval-Augmented Generation
-Hybrid search, chunking strategies, re-ranking and evaluation loops, built on **Pinecone**, **ChromaDB**, **Weaviate** and **FAISS**.
+I'm a **passionate AI Engineer** with **2+ years** of hands-on experience crafting production-grade **Generative AI solutions**. Currently working at **Centelon Solutions** in Bangalore, I specialize in building intelligent systems that make a real difference.
 
-</td>
-<td width="50%" valign="top">
+My journey in AI is driven by curiosity and innovation. I love exploring the endless possibilities of **Large Language Models**, architecting sophisticated **RAG pipelines**, and creating **multi-agent systems** that solve complex real-world challenges.
 
-### 🤖 Agentic Systems
-Multi-agent workflows with tool use, planning and memory, orchestrated with **LangChain** and custom control loops.
+### 🎯 Core Expertise
+- 🤖 **Gen AI Development** - LLM applications with GPT-4, Llama-2, Mistral
+- 🔍 **RAG Systems** - 85%+ accuracy pipelines with Pinecone & ChromaDB
+- ☁️ **Cloud Deployment** - Scalable solutions on AWS SageMaker & Azure
+- ⚡ **Model Fine-tuning** - LoRA/PEFT optimization techniques
+- 🚀 **API Development** - Robust inference APIs with Flask & FastAPI
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br clear="right"/>
 
-### ⚡ Fine-tuning & Optimization
-Parameter-efficient adaptation of open models (**Llama-2**, **Mistral**) with **LoRA / PEFT**, tuned for quality, latency and cost.
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-</td>
-<td width="50%" valign="top">
-
-### 🚀 Deployment & Serving
-Inference APIs with **FastAPI** and **Flask**, containerized with **Docker** and deployed on **AWS SageMaker** and **Azure**.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🧩 How I Think About RAG
-
-A simplified view of the pipeline pattern I build and iterate on:
+## 📚 Experience Timeline
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#312E81','primaryTextColor':'#ffffff','primaryBorderColor':'#6366F1','lineColor':'#818CF8','secondaryColor':'#1E1B4B','tertiaryColor':'#0F172A','fontFamily':'ui-sans-serif, system-ui'}}}%%
-flowchart LR
-    A[📄 Documents] --> B[Chunk & Embed]
-    B --> C[(Vector Store)]
-    Q[💬 User Query] --> R[Retriever]
-    C --> R
-    R --> RR[Re-ranker]
-    RR --> L[🧠 LLM]
-    L --> O[✅ Grounded Answer]
-    O -.-> E[Evaluation & Feedback]
-    E -.-> R
+%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#6366F1','primaryTextColor':'#fff','primaryBorderColor':'#818CF8','lineColor':'#A5B4FC','secondaryColor':'#4F46E5','tertiaryColor':'#312E81'}}}%%
+timeline
+    title My Professional Journey
+    section Education
+        2019-2022 : 🎓 Bachelor in Computer Applications
+                  : Rani Channamma University
+    section Professional Experience
+        2023-2024 : 💼 Junior Data Scientist
+                  : Inquipo Technologies
+        2024-Present : 🚀 Gen AI/ML Engineer
+                     : Centelon Solutions
+    section Open Source
+        Continuous : 🌟 Opensource Contribution
+             : Contributing to AI/ML Projects
 ```
 
-<br/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-| | |
-|:--|:--|
-| **Languages** | ![Python](https://skillicons.dev/icons?i=py) |
-| **LLM & ML** | ![PyTorch](https://skillicons.dev/icons?i=pytorch) ![TensorFlow](https://skillicons.dev/icons?i=tensorflow) ![sklearn](https://skillicons.dev/icons?i=sklearn) ![HuggingFace](https://img.shields.io/badge/🤗-Hugging_Face-FFD21E?style=flat-square&labelColor=000) ![LangChain](https://img.shields.io/badge/🦜-LangChain-121212?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) |
-| **Vector Search** | ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white) ![Chroma](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square) ![Weaviate](https://img.shields.io/badge/Weaviate-00C9A7?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0081CB?style=flat-square&logo=meta&logoColor=white) |
-| **Backend** | ![FastAPI](https://skillicons.dev/icons?i=fastapi) ![Flask](https://skillicons.dev/icons?i=flask) ![React](https://skillicons.dev/icons?i=react) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| **Cloud & Infra** | ![AWS](https://skillicons.dev/icons?i=aws) ![Azure](https://skillicons.dev/icons?i=azure) ![Docker](https://skillicons.dev/icons?i=docker) ![Kubernetes](https://skillicons.dev/icons?i=kubernetes) |
-| **Data** | ![Pandas](https://skillicons.dev/icons?i=pandas) ![NumPy](https://skillicons.dev/icons?i=numpy) |
+### 🤖 AI & Machine Learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/🦜_LangChain-121212?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge&logoColor=000)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+### 🗄️ Vector Databases & Search
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
+![Weaviate](https://img.shields.io/badge/Weaviate-00C9A7?style=for-the-badge)
+![Faiss](https://img.shields.io/badge/Faiss-0081CB?style=for-the-badge&logo=meta&logoColor=white)
+
+### ☁️ Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+### 🌐 Web Development & Frameworks
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+### 📊 Data Science & Analytics
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
 
-<br/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## 📌 Featured Projects
-
-<!-- Replace the placeholders below with your real repositories. Pinned-repo cards pull name, description and language automatically. -->
+## 🌟 Key Achievements
 
 <div align="center">
 
-<a href="https://github.com/Vijay-konakeri/YOUR-REPO-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vijay-konakeri&repo=YOUR-REPO-1&theme=tokyonight&hide_border=true&bg_color=0F172A" width="48%"/>
-</a>
-<a href="https://github.com/Vijay-konakeri/YOUR-REPO-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vijay-konakeri&repo=YOUR-REPO-2&theme=tokyonight&hide_border=true&bg_color=0F172A" width="48%"/>
-</a>
-
-<a href="https://github.com/Vijay-konakeri/YOUR-REPO-3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vijay-konakeri&repo=YOUR-REPO-3&theme=tokyonight&hide_border=true&bg_color=0F172A" width="48%"/>
-</a>
-<a href="https://github.com/Vijay-konakeri/YOUR-REPO-4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Vijay-konakeri&repo=YOUR-REPO-4&theme=tokyonight&hide_border=true&bg_color=0F172A" width="48%"/>
-</a>
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/000000/speed.png" width="64"/>
+<br><b>35%</b>
+<br><sub>Reduction in Dev Time</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/000000/accuracy.png" width="64"/>
+<br><b>85%+</b>
+<br><sub>Retrieval Accuracy</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/000000/documents.png" width="64"/>
+<br><b>4000+</b>
+<br><sub>Documents Indexed</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/000000/user-group-man-man.png" width="64"/>
+<br><b>50+</b>
+<br><sub>Developers Empowered</sub>
+</td>
+</tr>
+</table>
 
 </div>
 
-<br/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## 📊 GitHub Activity
+## 🏅 Certifications
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vijay-konakeri&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=818CF8&icon_color=6366F1" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-konakeri&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=818CF8" height="165"/>
+| 🎓 Certification | 🏛️ Organization | 📅 Status |
+|:----------------|:----------------|:----------|
+| **Oracle Certified Professional - Generative AI** | Oracle | ✅ Certified |
+| **Generative AI with Large Language Models** | Coursera | ✅ Certified |
+| **Deep Learning and Artificial Intelligence** | Udemy | ✅ Certified |
+| **Data Analytics Professional Certificate** | LinkedIn | ✅ Certified |
 
 </div>
 
-<br/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-## ✍️ Writing
 
-I write about building with LLMs on [Medium](https://medium.com/@vijay.bk698), covering practical RAG, evaluation and deployment lessons.
-
-<br/>
-
-## 🤝 Collaborate
-
-Open to **AI collaborations**, **open-source contributions** and **technical conversations** about LLMs and agentic systems.
+## 📫 Let's Connect!
 
 <div align="center">
 
-<a href="mailto:vijay.bk698@gmail.com"><img src="https://img.shields.io/badge/Get_in_touch-6366F1?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+### 💬 *I'm always excited to collaborate on innovative AI projects!*
 
-<br/><br/>
+**Open for:** AI Collaborations • Freelance Opportunities • Tech Consulting • Speaking Engagements
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:0F172A&height=100&section=footer" width="100%"/>
+<br>
+
+<p align="center">
+  <a href="https://linkedin.com/in/vijay-konakeri">
+    <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:vijay.bk698@gmail.com">
+    <img src="https://img.shields.io/badge/Drop_Me_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://twitter.com/vijaykonakeri">
+    <img src="https://img.shields.io/badge/Follow_on_Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
+  </a>
+  <a href="https://vijaykonakeri.dev">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+
+<br>
+
+### ⚡ *"Building the future with AI, one model at a time"* ⚡
+
+<br>
 
 </div>
+
