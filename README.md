@@ -1,182 +1,167 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vijay%20Konakeri&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=ffffff"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3A53,100:00B8D9&height=200&section=header&text=Vijay%20Konakeri&fontSize=60&fontColor=E6EDF3&fontAlignY=38&desc=Applied%20Research%20in%20LLM%20Systems%20%C2%B7%20Retrieval%20%C2%B7%20Agents&descSize=18&descAlignY=60&descColor=7EE7FF"/>
 
-### AI Engineer | Building Intelligent Systems with LLMs & Gen AI
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=00B8D9&center=true&vCenter=true&width=700&lines=Retrieval-augmented+generation+at+enterprise+scale;Multi-agent+orchestration+and+tool+protocols+(MCP%2C+A2A);Parameter-efficient+fine-tuning+(LoRA%2FQLoRA);Evaluation%2C+observability+and+guardrails+for+LLMs" alt="Research focus"/>
 
-<p align="center">
-  <a href="https://vijaykonakeri.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-4285F4?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/vijay-konakeri"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/Vijay-konakeri"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://medium.com/@vijay.bk698"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="mailto:vijay.bk698@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Gen+AI+%7C+LLMs+%7C+RAG+Systems;Building+Production+AI+Solutions;2%2B+Years+in+AI%2FML+Engineering;Open+Source+Contributor" alt="Typing SVG"/>
+[![Portfolio](https://img.shields.io/badge/portfolio-vijaykonakeri.dev-00B8D9?style=flat-square&labelColor=0D1117)](https://vijaykonakeri.dev)
+[![LinkedIn](https://img.shields.io/badge/linkedin-vijay--konakeri-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0D1117)](https://linkedin.com/in/vijay-konakeri)
+[![Medium](https://img.shields.io/badge/writing-medium-E6EDF3?style=flat-square&logo=medium&logoColor=white&labelColor=0D1117)](https://medium.com/@vijay.bk698)
+[![Twitter](https://img.shields.io/badge/twitter-@vijaykonakeri-1DA1F2?style=flat-square&logo=twitter&logoColor=white&labelColor=0D1117)](https://twitter.com/vijaykonakeri)
+[![Email](https://img.shields.io/badge/contact-vijay.bk698@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:vijay.bk698@gmail.com)
 
 </div>
 
-<br>
+---
 
-## 💫 About Me
+## `> abstract`
 
-<img align="right" alt="AI Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+I study and build **reliable LLM systems**: how to ground language models in enterprise knowledge, coordinate them as agents, adapt them cheaply, and measure whether they actually work. My work sits at the intersection of **information retrieval, agent design and LLM evaluation**, with a bias toward systems that survive contact with production.
 
-I'm a **passionate AI Engineer** with **2+ years** of hands-on experience crafting production-grade **Generative AI solutions**. Currently working at **Centelon Solutions** in Bangalore, I specialize in building intelligent systems that make a real difference.
+> **Guiding question:** *What does it take for a language model to be accurate, auditable and useful inside a real organisation?*
 
-My journey in AI is driven by curiosity and innovation. I love exploring the endless possibilities of **Large Language Models**, architecting sophisticated **RAG pipelines**, and creating **multi-agent systems** that solve complex real-world challenges.
+---
 
-### 🎯 Core Expertise
-- 🤖 **Gen AI Development** - LLM applications with GPT-4, Llama-2, Mistral
-- 🔍 **RAG Systems** - 85%+ accuracy pipelines with Pinecone & ChromaDB
-- ☁️ **Cloud Deployment** - Scalable solutions on AWS SageMaker & Azure
-- ⚡ **Model Fine-tuning** - LoRA/PEFT optimization techniques
-- 🚀 **API Development** - Robust inference APIs with Flask & FastAPI
+## `> research areas`
 
-<br clear="right"/>
+| # | Area | Questions I work on | Methods & tooling |
+|:-:|:-----|:--------------------|:------------------|
+| **01** | **Retrieval & Grounding** | How do we keep answers faithful across thousands of heterogeneous documents? | Hybrid & semantic search, reranking, query optimisation, GraphRAG, multimodal RAG |
+| **02** | **Agentic Systems** | How should agents plan, delegate, call tools and defer to humans? | LangGraph, MCP, A2A protocol, human-in-the-loop orchestration |
+| **03** | **Model Adaptation** | How far can small, targeted updates move a model's behaviour? | LoRA, QLoRA, PEFT, open-source LLMs (Llama, Qwen, Mistral) |
+| **04** | **Evaluation & Safety** | How do we detect hallucination, regressions and prompt injection before users do? | DeepEval, LangSmith, Langfuse, MLflow, guardrails |
+| **05** | **Context Engineering** | What information, in what shape, should reach the model at inference time? | Prompt design, context assembly, metadata filtering |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
 
-## 📚 Experience Timeline
+## `> system view`
+
+A simplified view of the retrieval-and-generation architecture I iterate on:
 
 ```mermaid
-%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#6366F1','primaryTextColor':'#fff','primaryBorderColor':'#818CF8','lineColor':'#A5B4FC','secondaryColor':'#4F46E5','tertiaryColor':'#312E81'}}}%%
-timeline
-    title My Professional Journey
-    section Education
-        2019-2022 : 🎓 Bachelor in Computer Applications
-                  : Rani Channamma University
-    section Professional Experience
-        2023-2024 : 💼 Junior Data Scientist
-                  : Inquipo Technologies
-        2024-Present : 🚀 Gen AI/ML Engineer
-                     : Centelon Solutions
-    section Open Source
-        Continuous : 🌟 Opensource Contribution
-             : Contributing to AI/ML Projects
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0B3A53','primaryTextColor':'#E6EDF3','primaryBorderColor':'#00B8D9','lineColor':'#00B8D9','secondaryColor':'#161B22','tertiaryColor':'#0D1117','fontFamily':'monospace'}}}%%
+flowchart LR
+    A[Enterprise documents] --> B[Chunking and embeddings]
+    B --> C[(Vector store<br/>Pinecone / Chroma / Azure AI Search)]
+    Q[User query] --> R[Query rewriting]
+    R --> H[Hybrid retrieval + rerank]
+    C --> H
+    H --> G[LLM with grounded context]
+    G --> V[Guardrails and evaluation]
+    V --> O[Answer with sources]
+    V -. traces and metrics .-> M[LangSmith / Langfuse / MLflow]
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
 
-## 🛠️ Tech Stack
+## `> selected work`
 
-<div align="center">
+### 1 · Retrieval over enterprise knowledge
+**Problem:** Teams could not reliably search thousands of internal documents.
+**Approach:** Semantic-search RAG pipelines on Pinecone and ChromaDB with tuned chunking and retrieval.
+**Result:** **85%+ retrieval accuracy** across **4,000+ documents**.
 
-### 🤖 AI & Machine Learning
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/🦜_LangChain-121212?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge&logoColor=000)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+### 2 · Codular — an AI coding assistant for VS Code
+**Problem:** Repetitive code generation, debugging and test-writing slowed engineering teams.
+**Approach:** A VS Code assistant built on Azure OpenAI GPT-4o covering generation, debugging and test-case creation.
+**Result:** **~35% reduction in development time** for **50+ internal developers**.
 
-### 🗄️ Vector Databases & Search
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge)
-![Weaviate](https://img.shields.io/badge/Weaviate-00C9A7?style=for-the-badge)
-![Faiss](https://img.shields.io/badge/Faiss-0081CB?style=for-the-badge&logo=meta&logoColor=white)
+### 3 · RFP Assistant
+**Problem:** Client proposals were slow to assemble from scattered material.
+**Approach:** RAG-based retrieval with automated PowerPoint generation (GPT, Flask, LangChain, `python-pptx`).
+**Result:** Faster proposal turnaround from retrieval straight to a finished deck.
 
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+### 4 · Synthetic Data Generator (SDG)
+**Problem:** Testing needed realistic data without exposing real records.
+**Approach:** LLM-driven synthetic data generation integrated into the testing workflow.
+**Result:** Accelerated test cycles.
 
-### 🌐 Web Development & Frameworks
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+### 5 · Inference infrastructure
+Low-latency, highly available inference APIs with CI/CD on **AWS** (SageMaker, Lambda, Docker, GitHub Actions) and **Azure AI Foundry**.
 
-### 📊 Data Science & Analytics
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
+---
 
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 🌟 Key Achievements
+## `> methods & instruments`
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/speed.png" width="64"/>
-<br><b>35%</b>
-<br><sub>Reduction in Dev Time</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/accuracy.png" width="64"/>
-<br><b>85%+</b>
-<br><sub>Retrieval Accuracy</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/documents.png" width="64"/>
-<br><b>4000+</b>
-<br><sub>Documents Indexed</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.icons8.com/fluency/96/000000/user-group-man-man.png" width="64"/>
-<br><b>50+</b>
-<br><sub>Developers Empowered</sub>
-</td>
-</tr>
-</table>
+**Models & APIs**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-0D1117?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic_Claude-0D1117?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-0D1117?style=flat-square&logo=googlegemini&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0D1117?style=flat-square&logo=huggingface&logoColor=FFD21E)
+![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+
+**Orchestration & Retrieval**
+
+![LangChain](https://img.shields.io/badge/LangChain-0D1117?style=flat-square&logo=langchain&logoColor=00B8D9)
+![LangGraph](https://img.shields.io/badge/LangGraph-0D1117?style=flat-square&logoColor=00B8D9)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-0D1117?style=flat-square&logoColor=00B8D9)
+![Pinecone](https://img.shields.io/badge/Pinecone-0D1117?style=flat-square&logo=pinecone&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-0D1117?style=flat-square&logoColor=FF6B6B)
+![Weaviate](https://img.shields.io/badge/Weaviate-0D1117?style=flat-square&logoColor=00C9A7)
+![FAISS](https://img.shields.io/badge/FAISS-0D1117?style=flat-square&logo=meta&logoColor=0081CB)
+
+**Evaluation & Observability**
+
+![DeepEval](https://img.shields.io/badge/DeepEval-0D1117?style=flat-square&logoColor=00B8D9)
+![LangSmith](https://img.shields.io/badge/LangSmith-0D1117?style=flat-square&logoColor=00B8D9)
+![Langfuse](https://img.shields.io/badge/Langfuse-0D1117?style=flat-square&logoColor=00B8D9)
+![MLflow](https://img.shields.io/badge/MLflow-0D1117?style=flat-square&logo=mlflow&logoColor=0194E2)
+
+**Systems & Deployment**
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
+![AWS](https://img.shields.io/badge/AWS-0D1117?style=flat-square&logo=amazonaws&logoColor=FF9900)
+![Azure](https://img.shields.io/badge/Azure-0D1117?style=flat-square&logo=microsoftazure&logoColor=0078D4)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
 
-## 🏅 Certifications
+## `> currently exploring`
+
+- Agent-to-agent protocols and interoperable tool ecosystems (MCP, A2A)
+- GraphRAG and knowledge-graph-augmented retrieval
+- Vision-language models and multimodal retrieval
+- Automated evaluation of agent trajectories, not just final answers
+- Defences against prompt injection in tool-using agents
+
+---
+
+## `> writing & open source`
+
+Technical notes on LLM systems are published on [Medium](https://medium.com/@vijay.bk698). I contribute to open-source AI/ML projects; see my [GitHub](https://github.com/Vijay-konakeri) for current work.
+
+---
+
+## `> activity`
 
 <div align="center">
 
-| 🎓 Certification | 🏛️ Organization | 📅 Status |
-|:----------------|:----------------|:----------|
-| **Oracle Certified Professional - Generative AI** | Oracle | ✅ Certified |
-| **Generative AI with Large Language Models** | Coursera | ✅ Certified |
-| **Deep Learning and Artificial Intelligence** | Udemy | ✅ Certified |
-| **Data Analytics Professional Certificate** | LinkedIn | ✅ Certified |
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vijay-konakeri&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00B8D9&icon_color=00B8D9&text_color=C9D1D9" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-konakeri&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00B8D9&text_color=C9D1D9" alt="Top languages"/>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+---
 
+## `> collaboration`
 
-## 📫 Let's Connect!
+Open to **research collaborations, applied-AI consulting and technical talks** on LLM systems, retrieval and agents.
 
 <div align="center">
 
-### 💬 *I'm always excited to collaborate on innovative AI projects!*
+[![Contact](https://img.shields.io/badge/Start_a_conversation-00B8D9?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:vijay.bk698@gmail.com)
 
-**Open for:** AI Collaborations • Freelance Opportunities • Tech Consulting • Speaking Engagements
+<br/>
 
-<br>
-
-<p align="center">
-  <a href="https://linkedin.com/in/vijay-konakeri">
-    <img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:vijay.bk698@gmail.com">
-    <img src="https://img.shields.io/badge/Drop_Me_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://twitter.com/vijaykonakeri">
-    <img src="https://img.shields.io/badge/Follow_on_Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/>
-  </a>
-  <a href="https://vijaykonakeri.dev">
-    <img src="https://img.shields.io/badge/Visit_My_Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-</p>
-
-<br>
-
-### ⚡ *"Building the future with AI, one model at a time"* ⚡
-
-<br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B8D9,50:0B3A53,100:0D1117&height=100&section=footer"/>
 
 </div>
-
