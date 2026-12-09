@@ -1,121 +1,52 @@
-<div align="center">
+Use this improved prompt with GitHub Copilot, Claude, or ChatGPT:
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:0F172A,100:0E7490&height=230&section=header&text=VIJAY%20KONAKERI&fontSize=54&fontColor=E0F2FE&fontAlignY=42&desc=Applied%20Research%20%C2%B7%20Generative%20AI%20Systems&descSize=16&descAlignY=64&descColor=67E8F9" width="100%"/>
+Redesign and update my GitHub Profile README (\`README.md\`) based on my latest resume, technical experience, and projects.\
+\
+\*\*Important: I do NOT want a traditional resume-style GitHub profile.\*\* I want it to look like a premium personal research and technology profile — something that reflects an AI researcher, Generative AI engineer, and technology builder.\
+\
+\### Design Direction\
+\- Create a unique, minimal, futuristic, and high-tech aesthetic.\
+\- Use a professional dark theme with subtle accents (cyan, electric blue, or similar).\
+\- Make the profile visually impressive, clean, and easy to scan.\
+\- Aim for a research-lab / AI innovation / engineering portfolio aesthetic.\
+\- Avoid generic GitHub README templates and overused developer profile designs.\
+\
+\### Content & Structure\
+Use my resume as the source of technical information, but don't copy its resume format.\
+\
+Highlight my identity through:\
+\- Generative AI, LLMs, and Agentic AI.\
+\- Advanced RAG and multi-agent systems.\
+\- LLM research, experimentation, and applied AI engineering.\
+\- MCP, LangGraph, model fine-tuning, and evaluation.\
+\- Cloud AI infrastructure (AWS and Azure).\
+\- Selected technical projects and open-source experiments.\
+\
+Present these as concise research interests, technical focus areas, and engineering explorations rather than employment history or resume bullet points.\
+\
+\### Visual Elements\
+\- A distinctive hero section with my name and a short, impactful tagline.\
+\- A custom-designed visual identity.\
+\- A sophisticated technical skills section with clean visual organization.\
+\- Selected projects presented as an innovation portfolio.\
+\- A minimal GitHub activity or contribution section, only if it complements the design.\
+\- Subtle visual details, SVG elements, and carefully selected badges where appropriate.\
+\
+\### Strict Design Rules\
+1\. Keep text extremely concise. No long paragraphs or unnecessary descriptions.\
+2\. Avoid resume sections such as Professional Summary, Work Experience, and Career Objective.\
+3\. Avoid excessive badges, emojis, skill icons, and GitHub statistics.\
+4\. Don't use unnecessary animations or flashy GIFs.\
+5\. Don't invent projects, achievements, research publications, or technical experience.\
+6\. Use my actual GitHub repositories and existing projects wherever possible.\
+7\. Ensure the README renders correctly on GitHub and is responsive across screen sizes.\
+8\. Maintain consistent typography, spacing, colors, and visual hierarchy.\
+\
+\### Final Goal\
+Make my GitHub profile feel like the personal digital space of a modern AI engineer and independent technology researcher — not someone uploading their resume to GitHub.\
+\
+\*\*Think premium, minimal, futuristic, research-oriented, and visually distinctive.\*\*\
+\
+First inspect my existing GitHub profile, repositories, and README. Then redesign the README and implement the changes directly. Preserve factual accuracy while giving the profile a completely refreshed visual identity.\
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=30&lines=agents+%E2%86%92+retrieval+%E2%86%92+evaluation;LLM+systems+that+ship+to+production;measure+everything.+hallucinate+nothing." alt="typing"/>
-
-<br/>
-
-<a href="https://vijaykonakeri.dev"><img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=flat-square&logo=googlechrome&logoColor=22D3EE&labelColor=020617"/></a>
-<a href="https://linkedin.com/in/vijay-konakeri"><img src="https://img.shields.io/badge/LINKEDIN-0F172A?style=flat-square&logo=linkedin&logoColor=22D3EE&labelColor=020617"/></a>
-<a href="https://medium.com/@vijay.bk698"><img src="https://img.shields.io/badge/WRITING-0F172A?style=flat-square&logo=medium&logoColor=22D3EE&labelColor=020617"/></a>
-<a href="mailto:vijay.bk698@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0F172A?style=flat-square&logo=gmail&logoColor=22D3EE&labelColor=020617"/></a>
-
-</div>
-
-<br/>
-
-```text
-┌─ ABSTRACT ──────────────────────────────────────────────────────────┐
-│                                                                     │
-│  Designing LLM-native systems: retrieval, agents, evaluation.       │
-│  Focus on reliability at enterprise scale.                          │
-│                                                                     │
-│  location   : Bengaluru, IN                                         │
-│  affiliation: Centelon Solutions                                    │
-│  status     : ● open to collaboration                               │
-│                                                                     │
-└─────────────────────────────────────────────────────────────────────┘
-```
-
-## `01` &nbsp;Research Focus
-
-<table>
-<tr>
-<td width="25%" align="center"><h3>🧠</h3><b>Agentic AI</b><br/><sub>LangGraph · MCP · A2A<br/>multi-agent orchestration</sub></td>
-<td width="25%" align="center"><h3>🔎</h3><b>Retrieval</b><br/><sub>RAG · GraphRAG · hybrid search<br/>reranking</sub></td>
-<td width="25%" align="center"><h3>🧪</h3><b>Evaluation</b><br/><sub>DeepEval · LangSmith<br/>hallucination &amp; guardrails</sub></td>
-<td width="25%" align="center"><h3>⚙️</h3><b>Adaptation</b><br/><sub>LoRA · QLoRA · PEFT<br/>open-source LLMs</sub></td>
-</tr>
-</table>
-
-## `02` &nbsp;System Architecture
-
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#0F172A','primaryTextColor':'#E0F2FE','primaryBorderColor':'#22D3EE','lineColor':'#22D3EE','fontFamily':'monospace'}}}%%
-flowchart LR
-    Q([Query]) --> R[Hybrid<br/>Retrieval]
-    R --> RR[Rerank]
-    RR --> A{{Agent<br/>Orchestrator}}
-    A --> L[LLM]
-    L --> G[Guardrails]
-    G --> O([Answer])
-    G -.-> E[(Eval &<br/>Observability)]
-    E -.-> R
-```
-
-## `03` &nbsp;Selected Systems
-
-| ID | System | Domain | Outcome |
-|:--:|:--|:--|:--|
-| `S-01` | **Codular** — VS Code coding agent | Dev tooling | **−35%** dev time · 50+ engineers |
-| `S-02` | **Enterprise RAG** — Pinecone · ChromaDB | Knowledge retrieval | **85%+** accuracy · 4K+ docs |
-| `S-03` | **RFP Assistant** — RAG → auto PPT | Proposals | Hours → minutes |
-| `S-04` | **SDG** — synthetic data generator | Testing | Faster QA cycles |
-
-## `04` &nbsp;Instrumentation
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/LlamaIndex-0F172A?style=flat-square&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/Claude-0F172A?style=flat-square&logo=anthropic&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/OpenAI-0F172A?style=flat-square&logo=openai&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/HuggingFace-0F172A?style=flat-square&logo=huggingface&logoColor=22D3EE&labelColor=020617"/>
-<br/>
-<img src="https://img.shields.io/badge/Pinecone-0F172A?style=flat-square&logo=pinecone&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/Weaviate-0F172A?style=flat-square&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/FAISS-0F172A?style=flat-square&logo=meta&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/Langfuse-0F172A?style=flat-square&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/MLflow-0F172A?style=flat-square&logo=mlflow&logoColor=22D3EE&labelColor=020617"/>
-<br/>
-<img src="https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonaws&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/Azure-0F172A?style=flat-square&logo=microsoftazure&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=22D3EE&labelColor=020617"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square&logo=githubactions&logoColor=22D3EE&labelColor=020617"/>
-
-</div>
-
-## `05` &nbsp;Telemetry
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vijay-konakeri&show_icons=true&hide_border=true&bg_color=0F172A&title_color=22D3EE&icon_color=22D3EE&text_color=CBD5E1&ring_color=22D3EE&hide_title=false"/>
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vijay-konakeri&layout=compact&hide_border=true&bg_color=0F172A&title_color=22D3EE&text_color=CBD5E1"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Vijay-konakeri&theme=dark&hide_border=true&background=0F172A&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=E0F2FE&sideNums=E0F2FE&dates=64748B" height="150"/>
-
-</div>
-
-## `06` &nbsp;Certified
-
-<div align="center">
-
-`Oracle · Gen AI Professional` &nbsp;·&nbsp; `Anthropic · MCP` &nbsp;·&nbsp; `Anthropic · Agent Skills` &nbsp;·&nbsp; `Coursera · LLMs`
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<sub><code>$ open --to collaboration, research, consulting</code></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,50:0F172A,100:020617&height=110&section=footer" width="100%"/>
-
-</div>
+**My recommendation:** Go with a *Dark AI Research Lab* aesthetic — near-black background, subtle cyan accents, minimal typography, technical diagrams, and a strong hero section. It will look much more distinctive than a typical developer portfolio.
